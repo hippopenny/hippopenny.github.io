@@ -1,0 +1,43 @@
+---
+layout: default
+---
+<div style="max-width: 640px; margin: 0 auto; padding: 3em 1em; text-align: center;">
+  <h1>Get {{ page.app_name }}</h1>
+  <p>Taking you to the right place. If nothing happens, pick one:</p>
+  <p>
+    <a href="{{ page.ios_url }}"><img src="/assets/images/appstore-badge-black.svg" alt="{{ page.app_name }} on the App Store" width="150"></a>
+    <a href="{{ page.android_url }}"><img src="/assets/images/google-play-badge.png" alt="{{ page.app_name }} on Google Play" width="185"></a>
+  </p>
+  <p><a href="{{ page.app_page }}">About {{ page.app_name }}</a></p>
+</div>
+<script>
+  (function () {
+    var ua = navigator.userAgent || "";
+    var store = /iPad|iPhone|iPod/.test(ua) ? "app_store" : /android/i.test(ua) ? "google_play" : "website";
+    var target = {
+      app_store: {{ page.ios_url | jsonify }},
+      google_play: {{ page.android_url | jsonify }},
+      website: {{ page.app_page | jsonify }}
+    }[store];
+
+    // replace() keeps this page out of history, so Back doesn't redirect again.
+    var gone = false;
+    function go() {
+      if (gone) return;
+      gone = true;
+      window.location.replace(target);
+    }
+
+    // Let analytics record the visit first, but never wait more than 800ms (ad blockers, slow networks).
+    setTimeout(go, 800);
+    if (store !== "website" && typeof gtag === "function") {
+      gtag("event", "store_redirect", {
+        app_name: {{ page.app_name | jsonify }},
+        store: store,
+        event_callback: go
+      });
+    } else {
+      go();
+    }
+  })();
+</script>

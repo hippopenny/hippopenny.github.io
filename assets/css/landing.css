@@ -64,6 +64,8 @@
 .hp a.hp-btn--ghost { color: var(--hp-text); border-color: var(--hp-line2); background: rgba(255,255,255,0.03); }
 .hp a.hp-btn--ghost:hover { border-color: rgba(255,255,255,0.3); }
 
+.hp-play { margin-top: 28px; color: var(--hp-muted); font-size: 15px; }
+
 /* Hero */
 .hp-hero {
   position: relative; overflow: hidden;
