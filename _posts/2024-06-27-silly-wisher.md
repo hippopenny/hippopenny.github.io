@@ -37,6 +37,8 @@ gallery4:
 
 🔥🔥🔥 New Silly Wisher: [Wacky Wisher](/wackywisher) 🔥🔥🔥
 
+**Love Silly Wisher?** Here are [3 games like Silly Wisher, for Star Rail, Wuthering Waves and Genshin](/games-like-silly-wisher/).
+
 **Merge break:** [Wacky Decky: Card Merge](/wackydecky/) — stack cards · [Wacky Fruit Merge](/wackyfruitmerge/) — **fruit merge** / **Suika** energy.
 
 **Check out the silly Character guides & builds:** [Genshin Impact roster](/characters/genshin-impact/) · [Genshin pull simulator](/pulls/genshin-impact/)
@@ -56,8 +58,8 @@ Download New Silly Wisher
 
 Download Silly Wisher
 
-[![AppStore](/assets/images/appstore-badge-black.svg){: width="150"}](https://apps.apple.com/us/app/wacky-wuwa/id6504840460) 
-[![PlayStore](/assets/images/google-play-badge.png){: width="185"}](https://play.google.com/store/apps/details?id=com.hippopenny.wuther)
+[![AppStore](/assets/images/appstore-badge-black.svg){: width="150"}](https://apps.apple.com/us/app/silly-wisher/id6444465724) 
+[![PlayStore](/assets/images/google-play-badge.png){: width="185"}](https://play.google.com/store/apps/details?id=com.sketchi.sillywisher)
 
 
 **Gameplay and Mechanics**
